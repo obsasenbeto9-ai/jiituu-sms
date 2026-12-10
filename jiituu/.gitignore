@@ -1,0 +1,7 @@
+node_modules
+server/.env
+server/.secret
+server/data.json
+server/private
+server/uploads
+server/backups

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JIITUU — Student Management & Digital Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><link rel="stylesheet" href="style.css"><script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script></head>
+<body>
+<header class="top"><a class="logo" href="#">jiituu<span>.</span></a>
+<div class="actions"><button id="theme" class="ghost" aria-label="Switch light/dark">◐</button><button id="loginBtn" class="btn">Sign in</button><button id="logout" class="ghost hide">Sign out</button></div></header>
+
+<main id="landing">
+ <section class="hero"><div><h1>One platform. Many services. Better education.</h1>
+  <p>JIITUU brings registration, digital ID, marks, attendance, permissions, fees and a digital library together for every school from KG to Grade 12.</p>
+  <button class="btn big" onclick="openLogin()">Open your dashboard</button></div>
+  <div class="idcard"><div class="idtop"><b>JIITUU</b><small>Student ID</small></div>
+   <div class="idbody"><div class="photo">BL</div><div><h3>Boontu Lemma</h3><p>Grade 10 · Section A</p><p class="mono">JT-1001</p></div>
+   <div class="qr"></div></div><div class="idfoot">Scan to verify · signed token, no personal data</div></div></section>
+ <section class="features" id="feat"></section>
+</main>
+
+<main id="app" class="hide"><nav id="nav"></nav><div id="view"></div></main>
+
+<dialog id="login"><form method="dialog" id="loginForm"><h2>Welcome back</h2>
+ <label>Username or student ID<input name="username" required></label>
+ <label>Password<input name="password" type="password" required></label>
+ <label id="codeL" class="hide">Authenticator code<input name="code" inputmode="numeric" autocomplete="one-time-code"></label>
+ <p class="err" id="lerr"></p><button class="btn">Sign in</button>
+ <button type="button" class="ghost small" id="forgot">Forgot password?</button>
+ <p class="hint">Demo: admin / admin123 · teacher / teach123 · librarian / lib123 · parent / parent123 · student: JT-1001 / JT-1001</p></form></dialog>
+<dialog id="verD"><form method="dialog"><h2>Transcript verification</h2><div id="verOut"></div><button class="btn">Close</button></form></dialog>
+<dialog id="resetD"><form id="resetF"><h2>Choose a new password</h2><label>New password (8+ characters)<input name="password" type="password" minlength="8" required></label><p class="err" id="rerr"></p><button class="btn">Save password</button></form></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="app.js"></script></body></html>

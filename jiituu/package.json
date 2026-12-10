@@ -1,0 +1,12 @@
+{
+  "name": "jiituu-project",
+  "private": true,
+  "description": "JIITUU: client (browser app) + server (Node.js API)",
+  "scripts": {
+    "postinstall": "npm --prefix server install",
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix server run dev",
+    "test": "npm --prefix server test",
+    "test:2fa": "npm --prefix server run test:2fa"
+  }
+}
